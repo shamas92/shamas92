@@ -15,16 +15,14 @@ I build full-stack and data-driven software, from interface to database. My rece
 
 **Currently:** M.Sc. Computer Science student at TU Dresden, based in Dresden and open to working-student software or data roles.
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://shamasrehman.vercel.app/work/leaselens"><img alt="LeaseLens case study" src="assets/projects/leaselens.jpg" width="100%"></a><br><strong><a href="https://github.com/shamas92/leaselens">LeaseLens</a></strong> · document analysis and deposit evidence</td>
-    <td width="50%"><a href="https://shamasrehman.vercel.app/work/upliftu"><img alt="UpliftU case study" src="assets/projects/upliftu.jpg" width="100%"></a><br><strong><a href="https://github.com/shamas92/upliftu">UpliftU</a></strong> · empathetic-support chatbot</td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://shamasrehman.vercel.app/work/quality-crm"><img alt="Quality Management CRM case study" src="assets/projects/quality-crm.jpg" width="100%"></a><br><strong><a href="https://github.com/shamas92/QM-CRM">Quality Management CRM</a></strong> · defect tracking and resolution workflows</td>
-    <td width="50%"><a href="https://shamasrehman.vercel.app/work/hitec-cms"><img alt="HITEC web platform case study" src="assets/projects/hitec-cms.jpg" width="100%"></a><br><strong><a href="https://github.com/shamas92/HitecWebsite">HITEC Web Platform</a></strong> · university website and admin panel</td>
-  </tr>
-</table>
+## Engineering focus
+
+| Area | Evidence |
+|---|---|
+| **Full-stack product development** | LeaseLens, HITEC web platform, Quality Management CRM |
+| **Data engineering** | Airflow ETL, PostgreSQL star schema, duplicate-proof upserts, data-quality gate |
+| **Applied AI and NLP** | SAM 3.1 image segmentation, Sentence-BERT retrieval, LLM-assisted workflows |
+| **Quality and verification** | 197 LeaseLens tests, CI checks, documented limits and security status |
 
 ## Selected work
 
@@ -57,6 +55,13 @@ I build full-stack and data-driven software, from interface to database. My rece
 - **Backend and web:** FastAPI, ASP.NET MVC, Laravel, React, Next.js, REST APIs
 - **Data:** PostgreSQL, MySQL, SQL Server, Apache Airflow, Power BI
 - **Working tools:** Git, Docker, Linux, automated tests
+
+## How I work
+
+- Build the complete path from interface to database, then verify it with tests or repeatable checks.
+- Document setup, assumptions, limitations, and security status plainly.
+- Prefer measured results and working demos over broad claims.
+- Keep project READMEs useful for the next developer who clones the repository.
 
 ## Experience and education
 
