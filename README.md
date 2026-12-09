@@ -15,6 +15,17 @@ I build full-stack and data-driven software, from interface to database. My rece
 
 **Currently:** M.Sc. Computer Science student at TU Dresden, based in Dresden and open to working-student software or data roles.
 
+<table>
+  <tr>
+    <td width="50%"><a href="https://shamasrehman.vercel.app/work/leaselens"><img alt="LeaseLens case study" src="assets/projects/leaselens.jpg" width="100%"></a><br><strong><a href="https://github.com/shamas92/leaselens">LeaseLens</a></strong> · document analysis and deposit evidence</td>
+    <td width="50%"><a href="https://shamasrehman.vercel.app/work/upliftu"><img alt="UpliftU case study" src="assets/projects/upliftu.jpg" width="100%"></a><br><strong><a href="https://github.com/shamas92/upliftu">UpliftU</a></strong> · empathetic-support chatbot</td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://shamasrehman.vercel.app/work/quality-crm"><img alt="Quality Management CRM case study" src="assets/projects/quality-crm.jpg" width="100%"></a><br><strong><a href="https://github.com/shamas92/QM-CRM">Quality Management CRM</a></strong> · defect tracking and resolution workflows</td>
+    <td width="50%"><a href="https://shamasrehman.vercel.app/work/hitec-cms"><img alt="HITEC web platform case study" src="assets/projects/hitec-cms.jpg" width="100%"></a><br><strong><a href="https://github.com/shamas92/HitecWebsite">HITEC Web Platform</a></strong> · university website and admin panel</td>
+  </tr>
+</table>
+
 ## Selected work
 
 | Project | What it does | Stack | Proof |
