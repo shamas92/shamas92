@@ -107,69 +107,69 @@ open_to:
 **Languages**
 
 <p>
-  ![Python](https://img.shields.io/badge/Python-121a3a?style=flat-square&logo=python&logoColor=ffd43b)
-  ![TypeScript](https://img.shields.io/badge/TypeScript-121a3a?style=flat-square&logo=typescript&logoColor=38bdf8)
-  ![JavaScript](https://img.shields.io/badge/JavaScript-121a3a?style=flat-square&logo=javascript&logoColor=f7df1e)
-  ![C#](https://img.shields.io/badge/C%23-121a3a?style=flat-square&logo=dotnet&logoColor=a78bfa)
-  ![PHP](https://img.shields.io/badge/PHP-121a3a?style=flat-square&logo=php&logoColor=818cf8)
-  ![SQL](https://img.shields.io/badge/SQL-121a3a?style=flat-square&logo=postgresql&logoColor=38bdf8)
-  ![HTML5](https://img.shields.io/badge/HTML5-121a3a?style=flat-square&logo=html5&logoColor=fb7185)
-  ![CSS3](https://img.shields.io/badge/CSS3-121a3a?style=flat-square&logo=css3&logoColor=38bdf8)
+  <img alt="Python" src="https://img.shields.io/badge/Python-121a3a?style=flat-square&logo=python&logoColor=ffd43b">
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-121a3a?style=flat-square&logo=typescript&logoColor=38bdf8">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-121a3a?style=flat-square&logo=javascript&logoColor=f7df1e">
+  <img alt="C#" src="https://img.shields.io/badge/C%23-121a3a?style=flat-square&logo=dotnet&logoColor=a78bfa">
+  <img alt="PHP" src="https://img.shields.io/badge/PHP-121a3a?style=flat-square&logo=php&logoColor=818cf8">
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-121a3a?style=flat-square&logo=postgresql&logoColor=38bdf8">
+  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-121a3a?style=flat-square&logo=html5&logoColor=fb7185">
+  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-121a3a?style=flat-square&logo=css3&logoColor=38bdf8">
 </p>
 
 **Frontend**
 
 <p>
-  ![Next.js](https://img.shields.io/badge/Next.js-121a3a?style=flat-square&logo=nextdotjs&logoColor=ffffff)
-  ![React](https://img.shields.io/badge/React-121a3a?style=flat-square&logo=react&logoColor=22d3ee)
-  ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-121a3a?style=flat-square&logo=tailwindcss&logoColor=22d3ee)
-  ![Bootstrap](https://img.shields.io/badge/Bootstrap-121a3a?style=flat-square&logo=bootstrap&logoColor=a78bfa)
-  ![jQuery](https://img.shields.io/badge/jQuery-121a3a?style=flat-square&logo=jquery&logoColor=38bdf8)
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-121a3a?style=flat-square&logo=nextdotjs&logoColor=ffffff">
+  <img alt="React" src="https://img.shields.io/badge/React-121a3a?style=flat-square&logo=react&logoColor=22d3ee">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-121a3a?style=flat-square&logo=tailwindcss&logoColor=22d3ee">
+  <img alt="Bootstrap" src="https://img.shields.io/badge/Bootstrap-121a3a?style=flat-square&logo=bootstrap&logoColor=a78bfa">
+  <img alt="jQuery" src="https://img.shields.io/badge/jQuery-121a3a?style=flat-square&logo=jquery&logoColor=38bdf8">
 </p>
 
 **Backend**
 
 <p>
-  ![FastAPI](https://img.shields.io/badge/FastAPI-121a3a?style=flat-square&logo=fastapi&logoColor=2dd4bf)
-  ![ASP.NET MVC](https://img.shields.io/badge/ASP.NET%20MVC-121a3a?style=flat-square&logo=dotnet&logoColor=a78bfa)
-  ![Laravel](https://img.shields.io/badge/Laravel-121a3a?style=flat-square&logo=laravel&logoColor=fb7185)
-  ![REST APIs](https://img.shields.io/badge/REST%20APIs-121a3a?style=flat-square)
-  ![Entity Framework](https://img.shields.io/badge/Entity%20Framework-121a3a?style=flat-square)
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-121a3a?style=flat-square&logo=fastapi&logoColor=2dd4bf">
+  <img alt="ASP.NET MVC" src="https://img.shields.io/badge/ASP.NET%20MVC-121a3a?style=flat-square&logo=dotnet&logoColor=a78bfa">
+  <img alt="Laravel" src="https://img.shields.io/badge/Laravel-121a3a?style=flat-square&logo=laravel&logoColor=fb7185">
+  <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-121a3a?style=flat-square">
+  <img alt="Entity Framework" src="https://img.shields.io/badge/Entity%20Framework-121a3a?style=flat-square">
 </p>
 
 **Data & Databases**
 
 <p>
-  ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-121a3a?style=flat-square&logo=postgresql&logoColor=38bdf8)
-  ![MySQL](https://img.shields.io/badge/MySQL-121a3a?style=flat-square&logo=mysql&logoColor=38bdf8)
-  ![SQL Server](https://img.shields.io/badge/SQL%20Server-121a3a?style=flat-square&logo=microsoftsqlserver&logoColor=fb7185)
-  ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-121a3a?style=flat-square&logo=apacheairflow&logoColor=22d3ee)
-  ![Parquet](https://img.shields.io/badge/Parquet-121a3a?style=flat-square)
-  ![MinIO](https://img.shields.io/badge/MinIO-121a3a?style=flat-square&logo=minio&logoColor=fb7185)
-  ![Power BI](https://img.shields.io/badge/Power%20BI-121a3a?style=flat-square&logo=powerbi&logoColor=fbbf24)
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-121a3a?style=flat-square&logo=postgresql&logoColor=38bdf8">
+  <img alt="MySQL" src="https://img.shields.io/badge/MySQL-121a3a?style=flat-square&logo=mysql&logoColor=38bdf8">
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-121a3a?style=flat-square&logo=microsoftsqlserver&logoColor=fb7185">
+  <img alt="Apache Airflow" src="https://img.shields.io/badge/Apache%20Airflow-121a3a?style=flat-square&logo=apacheairflow&logoColor=22d3ee">
+  <img alt="Parquet" src="https://img.shields.io/badge/Parquet-121a3a?style=flat-square">
+  <img alt="MinIO" src="https://img.shields.io/badge/MinIO-121a3a?style=flat-square&logo=minio&logoColor=fb7185">
+  <img alt="Power BI" src="https://img.shields.io/badge/Power%20BI-121a3a?style=flat-square&logo=powerbi&logoColor=fbbf24">
 </p>
 
 **AI & ML**
 
 <p>
-  ![PyTorch](https://img.shields.io/badge/PyTorch-121a3a?style=flat-square&logo=pytorch&logoColor=fb7185)
-  ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-121a3a?style=flat-square&logo=huggingface&logoColor=fbbf24)
-  ![Sentence Transformers](https://img.shields.io/badge/Sentence%20Transformers-121a3a?style=flat-square)
-  ![scikit-learn](https://img.shields.io/badge/scikit--learn-121a3a?style=flat-square&logo=scikitlearn&logoColor=fb923c)
-  ![Streamlit](https://img.shields.io/badge/Streamlit-121a3a?style=flat-square&logo=streamlit&logoColor=fb7185)
-  ![Groq](https://img.shields.io/badge/Groq-121a3a?style=flat-square)
-  ![SAM 3.1](https://img.shields.io/badge/SAM%203.1-121a3a?style=flat-square)
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-121a3a?style=flat-square&logo=pytorch&logoColor=fb7185">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-121a3a?style=flat-square&logo=huggingface&logoColor=fbbf24">
+  <img alt="Sentence Transformers" src="https://img.shields.io/badge/Sentence%20Transformers-121a3a?style=flat-square">
+  <img alt="scikit-learn" src="https://img.shields.io/badge/scikit--learn-121a3a?style=flat-square&logo=scikitlearn&logoColor=fb923c">
+  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-121a3a?style=flat-square&logo=streamlit&logoColor=fb7185">
+  <img alt="Groq" src="https://img.shields.io/badge/Groq-121a3a?style=flat-square">
+  <img alt="SAM 3.1" src="https://img.shields.io/badge/SAM%203.1-121a3a?style=flat-square">
 </p>
 
 **Tools & Delivery**
 
 <p>
-  ![Git](https://img.shields.io/badge/Git-121a3a?style=flat-square&logo=git&logoColor=fb7185)
-  ![GitHub](https://img.shields.io/badge/GitHub-121a3a?style=flat-square&logo=github&logoColor=ffffff)
-  ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-121a3a?style=flat-square&logo=githubactions&logoColor=38bdf8)
-  ![Docker](https://img.shields.io/badge/Docker-121a3a?style=flat-square&logo=docker&logoColor=38bdf8)
-  ![Linux](https://img.shields.io/badge/Linux-121a3a?style=flat-square&logo=linux&logoColor=fbbf24)
-  ![Vercel](https://img.shields.io/badge/Vercel-121a3a?style=flat-square&logo=vercel&logoColor=ffffff)
+  <img alt="Git" src="https://img.shields.io/badge/Git-121a3a?style=flat-square&logo=git&logoColor=fb7185">
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-121a3a?style=flat-square&logo=github&logoColor=ffffff">
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-121a3a?style=flat-square&logo=githubactions&logoColor=38bdf8">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-121a3a?style=flat-square&logo=docker&logoColor=38bdf8">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-121a3a?style=flat-square&logo=linux&logoColor=fbbf24">
+  <img alt="Vercel" src="https://img.shields.io/badge/Vercel-121a3a?style=flat-square&logo=vercel&logoColor=ffffff">
 </p>
 
 <p align="center">
