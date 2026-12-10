@@ -269,8 +269,3 @@ open_to:
   <a href="https://shamasrehman.vercel.app">Portfolio</a> · <a href="https://www.linkedin.com/in/shamasrehman">LinkedIn</a> · <a href="https://shamasrehman.vercel.app/Shamas_Ur_Rehman_CV.pdf">CV</a> · <a href="mailto:shamasrehman249@gmail.com">Email</a>
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg">
-  <img alt="Thanks for visiting — let's build something useful. Dresden, TU Dresden, Software, Data, AI." src="assets/footer-light.svg" width="100%">
-</picture>
