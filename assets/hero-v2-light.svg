@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="t d">
+<title id="t">Shamas Ur Rehman — Software Developer</title>
+<desc id="d">Software Developer, Data and AI Systems. M.Sc. Computer Science at TU Dresden, based in Dresden, open to working-student roles in software development and data.</desc>
+<rect width="1200" height="320" fill="#ffffff"/>
+<text x="80" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="62" font-weight="700" letter-spacing="-1" fill="#1f2328">Shamas Ur Rehman</text>
+<rect x="82" y="142" width="72" height="4" rx="2" fill="#0969da"/>
+<text x="80" y="192" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="600" fill="#0969da">Software Developer · Data &amp; AI Systems</text>
+<text x="80" y="234" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="20" fill="#59636e">M.Sc. Computer Science, TU Dresden · Dresden, Germany</text>
+<rect x="80" y="258" width="12" height="12" rx="6" fill="#3fb950"/>
+<text x="104" y="270" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" fill="#59636e">Open to working-student roles in software development and data</text>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#59636e">
+<rect x="928" y="72" width="192" height="192" rx="24" fill="none" stroke="#d1d9e0" stroke-width="2"/>
+<text x="1024" y="188" text-anchor="middle" font-size="64" font-weight="700" fill="#1f2328">SR</text>
+</g>
+</svg>
