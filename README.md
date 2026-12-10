@@ -5,10 +5,10 @@
 </picture>
 
 <p align="center">
-  <a href="https://shamasrehman.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-shamasrehman.vercel.app-bff73b?style=for-the-badge&logo=vercel&logoColor=141413"></a>
-  <a href="https://www.linkedin.com/in/shamasrehman"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-shamasrehman-141413?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="https://shamasrehman.vercel.app/Shamas_Ur_Rehman_CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/CV-Download_PDF-141413?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
-  <a href="mailto:shamasrehman249@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write_to_me-141413?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://shamasrehman.vercel.app"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-View-bff73b?style=for-the-badge&logo=vercel&logoColor=141413"></a>
+  <a href="https://www.linkedin.com/in/shamasrehman"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-141413?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://shamasrehman.vercel.app/Shamas_Ur_Rehman_CV.pdf"><img alt="Download CV" src="https://img.shields.io/badge/CV-Download-141413?style=for-the-badge&logo=adobeacrobatreader&logoColor=white"></a>
+  <a href="mailto:shamasrehman249@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Write-141413?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 Software developer and TU Dresden M.Sc. Computer Science student based in Dresden. I build end-to-end web and data systems with Python, TypeScript, C#, PHP, and SQL, then verify them with tests and repeatable checks.
@@ -82,8 +82,8 @@ Software developer and TU Dresden M.Sc. Computer Science student based in Dresde
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,ts,js,cs,php,nextjs,react,fastapi,laravel,postgres,mysql,docker,git,github&theme=dark&perline=7">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,ts,js,cs,php,nextjs,react,fastapi,laravel,postgres,mysql,docker,git,github&theme=light&perline=7">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Ccs%2Cphp%2Cnextjs%2Creact%2Cfastapi%2Claravel%2Cpostgres%2Cmysql%2Cdocker%2Cgit%2Cgithub&theme=dark&perline=7">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python%2Cts%2Cjs%2Ccs%2Cphp%2Cnextjs%2Creact%2Cfastapi%2Claravel%2Cpostgres%2Cmysql%2Cdocker%2Cgit%2Cgithub&theme=light&perline=7">
     <img alt="Python, TypeScript, JavaScript, C#, PHP, Next.js, React, FastAPI, Laravel, PostgreSQL, MySQL, Docker, Git, GitHub" src="https://skillicons.dev/icons?i=python,ts,js,cs,php,nextjs,react,fastapi,laravel,postgres,mysql,docker,git,github&theme=light&perline=7">
   </picture>
 </p>
