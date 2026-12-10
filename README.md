@@ -21,16 +21,6 @@
   <img alt="Profile views" src="https://komarev.com/ghpvc/?username=shamas92&label=Profile%20views&color=7c3aed&style=flat-square">
 </p>
 
-<p align="center">
-  <img alt="Building web platforms, data pipelines, NLP systems, and tested software" src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=22D3EE&center=true&vCenter=true&width=760&lines=Building+web+platforms+and+APIs;Designing+data+pipelines+and+databases;Applying+NLP+and+computer+vision;Testing+systems+before+shipping+them">
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/divider-light.svg">
-  <img alt="" src="assets/divider-light.svg" width="100%">
-</picture>
-
 ## 👨‍💻 About Me
 
 <table>
