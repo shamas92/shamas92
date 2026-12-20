@@ -65,7 +65,7 @@ open_to:
 | NLP prototypes | Data Visualization | RAG workflows | Software or data team |
 
 <p>
-  <img alt="Currently building LeaseLens" src="https://img.shields.io/badge/Currently_Building-LeaseLens-121a3a?style=flat-square&logo=github&logoColor=22d3ee">
+  <img alt="Currently building LineSight" src="https://img.shields.io/badge/Currently_Building-LineSight-121a3a?style=flat-square&logo=github&logoColor=22d3ee">
   <img alt="Currently studying TU Dresden" src="https://img.shields.io/badge/Currently_Studying-TU_Dresden-121a3a?style=flat-square&logo=academia&logoColor=a78bfa">
   <img alt="Exploring LLMs RAG SAM" src="https://img.shields.io/badge/Exploring-LLMs_%C2%B7_RAG_%C2%B7_SAM-121a3a?style=flat-square&logo=huggingface&logoColor=fbbf24">
   <img alt="Availability working student" src="https://img.shields.io/badge/Availability-Working_Student-121a3a?style=flat-square&logo=target&logoColor=fb7185">
@@ -75,6 +75,7 @@ open_to:
 
 | Project | What it does | Main stack | Links |
 |---|---|---|---|
+| **LineSight** | Equipment-data/SPC platform: live drift simulation plus real UCI SECOM semiconductor data (1,567 units, 104 failures) with failure-prediction model | C#, ASP.NET Core, PostgreSQL, Python, React, TypeScript | [Repo](https://github.com/shamas92/linesight) · [Live demo](https://linesight-zeta.vercel.app) · [Case study](https://shamasrehman.vercel.app/work/linesight) |
 | **LeaseLens** | Lease review and rental-deposit evidence using document analysis and image segmentation | TypeScript, Next.js, Python, FastAPI, SAM 3.1 | [Repo](https://github.com/shamas92/leaselens) · [Case study](https://shamasrehman.vercel.app/work/leaselens) · [Release](https://github.com/shamas92/leaselens/releases/tag/v1.0.0-meta-hackathon) |
 | **Sales ETL Pipeline** | Idempotent ETL into a PostgreSQL star schema with a data-quality gate | Python, Airflow, PostgreSQL, Docker | [Repo](https://github.com/shamas92/sales-etl-pipeline) · [Release](https://github.com/shamas92/sales-etl-pipeline/releases/tag/v0.1.0) |
 | **UpliftU** | Empathetic support chatbot using Sentence-BERT retrieval and an LLM | Python, Streamlit, Groq | [Repo](https://github.com/shamas92/upliftu) · [Case study](https://shamasrehman.vercel.app/work/upliftu) · [Release](https://github.com/shamas92/upliftu/releases/tag/v0.1.0) |
